@@ -1,0 +1,23 @@
+Dicas para os desafios
+
+Na parte 1:
+
+-adicione a função de mudar a tela de autenticação
+-adicione os nomes corretos para as variáveis que faltam nome
+-corrija os if's e else's errados
+-adicione um colchete em uma área correta
+
+Na parte 2:
+
+-defina os números dentro dos if's
+-adicione um colchete em uma área correta
+-adicione os nomes corretos para as variáveis que faltam nome
+
+Na parte 3:
+
+-adicione const em alguma parte
+-adicione os nomes corretos para as variáveis que faltam nome
+-procure os elementos de id no html e adicione no JS
+-se tiver algum colchete ou algo fora concertar
+
+No final de tudo junte o código e teste seu funcionamente
